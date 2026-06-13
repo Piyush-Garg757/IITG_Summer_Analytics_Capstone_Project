@@ -234,9 +234,9 @@ ID,class
 
 | Metric           | Score |
 |------------------|-------|
-| Accuracy         | —     |
-| F1 Macro (CV)    | —     |
-| F1 Macro (Train) | —     |
+| Accuracy         | 90.4  |
+| F1 Macro (CV)    | 0.75  |
+| F1 Macro (Train) | 0.80  |
 
 ---
 
